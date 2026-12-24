@@ -136,7 +136,7 @@ More experiments, projects, and unfinished ideas live in my repositories.
 
   <br/><br/>
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=afsaldigitalart&bg_color=050510&color=00F5FF&line=7B2CFF&point=FF00FF&area=true&hide_border=true" width="100%" alt="Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=afsaldigitalart&theme=tokyonight" width="100%" alt="GitHub Profile Details" />
 
   <br/><br/>
 
