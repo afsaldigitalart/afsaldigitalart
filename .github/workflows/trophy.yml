@@ -2,10 +2,10 @@
 name: Generate Trophy Card
 
 on:
+  workflow_dispatch:
+
   schedule:
     - cron: "0 */12 * * *"
-
-  workflow_dispatch:
 
   push:
     branches:
@@ -23,8 +23,8 @@ jobs:
       - name: Generate trophy.svg
         uses: Erik-Donath/github-profile-trophy@feature/generate-svg
         with:
-          username: ${{ github.repository_owner }}
-          file: dist/trophy.svg
+          username: afsaldigitalart
+          output_path: dist/trophy.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           theme: dracula
           max-rows: 1
@@ -33,7 +33,7 @@ jobs:
           no-background: false
           no-frame: false
 
-      - name: Push trophy.svg to output branch
+      - name: Push trophy.svg
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: trophy-output
